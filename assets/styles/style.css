@@ -1,0 +1,97 @@
+@import url(./font.css);
+@import url(./reset.css);
+
+.wrapper{
+    display: flex;
+    gap: 13px;
+    padding: 88px 138px 0 138px;
+   
+}
+.carts{
+   max-width: 380px;
+    background: #f3f3f3;
+
+}
+.carts__image{
+    position: relative;
+}
+.like__image  {
+    position: absolute;
+    top:34px;
+    right: 32px;
+
+}
+.sales{
+    background: #e52d2d;
+   border-radius: 10px;
+width: 78px;
+height: 39px;
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+color: #fff;
+border:none;
+position:absolute;
+top: 34px;
+left: 30px;
+}
+.carts__text{
+    padding: 29px;
+}
+.font__weight__size{
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.text__names{
+font-weight: 700;
+font-size: 24px;
+color: #000;
+margin-bottom: 21px;
+}
+.text__anwer{
+    display: flex;
+}
+.text__color{
+font-weight: 400;
+font-size: 12px;
+color: #000;
+min-width: 89px;
+}
+.text__age{
+    
+font-weight: 400;
+font-size: 12px;
+color: #000;
+min-width: 89px;
+}
+.text__foots{
+   
+font-weight: 400;
+font-size: 12px;
+color: #000;
+min-width: 89px;
+}
+.text__price{
+    margin-top: 16px;
+font-weight: 700;
+font-size: 24px;
+color: #000;
+}
+.button{
+font-weight: 700;
+font-size: 16px;
+text-align: center;
+color: #fff;
+width: 380px;
+height: 65px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+transition: .3s;
+background: #6ebbd3;
+}
+.button:hover{
+    transition: .3s;
+    background:  #000;
+}
